@@ -16,6 +16,12 @@
       "description": "Disable vscode-jsonrpc, glsp needs 8.2.0",
       "matchDepNames": ["vscode-jsonrpc"],
       "enabled": false
+    },
+    {
+      "description": "ignore private openapi maven artifact",
+      "matchManagers": ["maven"],
+      "matchPackageNames": ["ch.ivyteam.openapi:openapi"],
+      "enabled": false
     }
   ]
 }
