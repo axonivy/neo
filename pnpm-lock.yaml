@@ -16,37 +16,37 @@ importers:
     dependencies:
       '@axonivy/dataclass-editor':
         specifier: next-12.0.21
-        version: 12.0.21-next.785.3a6615a(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
+        version: 12.0.21-next.787.99de0d7(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)
       '@axonivy/dataclass-editor-protocol':
         specifier: next-12.0.21
-        version: 12.0.21-next.785.3a6615a
+        version: 12.0.21-next.787.99de0d7
       '@axonivy/form-editor':
         specifier: next-12.0.21
-        version: 12.0.21-next.1088.9fb82e1(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
+        version: 12.0.21-next.1090.cc802e4(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)
       '@axonivy/form-editor-core':
         specifier: next-12.0.21
-        version: 12.0.21-next.1088.9fb82e1(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)
+        version: 12.0.21-next.1090.cc802e4(@axonivy/jsonrpc@12.0.21-next.866.cc81446)
       '@axonivy/form-editor-protocol':
         specifier: next-12.0.21
-        version: 12.0.21-next.1088.9fb82e1
+        version: 12.0.21-next.1090.cc802e4
       '@axonivy/jsonrpc':
         specifier: next-12.0.21
-        version: 12.0.21-next.864.a11f18f
+        version: 12.0.21-next.866.cc81446
       '@axonivy/process-editor-inscription-protocol':
         specifier: ~12.0.16-next
         version: 12.0.16-next.1738.f4e57a8e
       '@axonivy/ui-components':
         specifier: next-12.0.21
-        version: 12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@axonivy/ui-icons':
         specifier: next-12.0.21
-        version: 12.0.21-next.864.a11f18f
+        version: 12.0.21-next.866.cc81446
       '@axonivy/variable-editor':
         specifier: next-12.0.21
-        version: 12.0.21-next.957.a915037(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 12.0.21-next.959.e68cc78(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@axonivy/variable-editor-protocol':
         specifier: next-12.0.21
-        version: 12.0.21-next.957.a915037
+        version: 12.0.21-next.959.e68cc78
       '@eclipse-glsp/protocol':
         specifier: 2.3.0
         version: 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))
@@ -55,7 +55,7 @@ importers:
         version: 7.18.7(react-router@7.18.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.9.3)
       '@tanstack/react-query':
         specifier: ^5.108.5
-        version: 5.108.5(@types/react@18.3.32)(react@18.3.1)
+        version: 5.108.7(@types/react@18.3.32)(react@18.3.1)
       isbot:
         specifier: ^5.2.5
         version: 5.2.5
@@ -83,13 +83,13 @@ importers:
     devDependencies:
       '@axonivy/eslint-config':
         specifier: next-12.0.21
-        version: 12.0.21-next.864.a11f18f(jiti@2.7.0)(supports-color@7.2.0)(typescript@5.9.3)
+        version: 12.0.21-next.866.cc81446(jiti@2.7.0)(supports-color@7.2.0)(typescript@5.9.3)
       '@react-router/dev':
         specifier: ^7.18.7
-        version: 7.18.7(@types/node@26.6.11)(jiti@2.7.0)(react-router@7.18.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(yaml@2.9.1)
+        version: 7.18.7(@types/node@26.6.12)(jiti@2.7.0)(react-router@7.18.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))(yaml@2.9.1)
       '@tanstack/react-query-devtools':
         specifier: ^5.108.5
-        version: 5.108.5(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(@types/react@18.3.32)(react@18.3.1)
+        version: 5.108.7(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(@types/react@18.3.32)(react@18.3.1)
       '@testing-library/jest-dom':
         specifier: ^6.10.0
         version: 6.10.0(@testing-library/dom@10.4.2)
@@ -98,7 +98,7 @@ importers:
         version: 16.3.3(@testing-library/dom@10.4.2)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@types/node':
         specifier: ^26.6.11
-        version: 26.6.11
+        version: 26.6.12
       '@types/react':
         specifier: ^18.3.32
         version: 18.3.32
@@ -110,13 +110,13 @@ importers:
         version: 0.5.7(@vanilla-extract/css@1.21.2)
       '@vitejs/plugin-react':
         specifier: ^4.7.0
-        version: 4.7.0(supports-color@7.2.0)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.7.0(supports-color@7.2.0)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       happy-dom:
         specifier: ^21.0.4
         version: 21.0.4
       orval:
-        specifier: 8.51.0
-        version: 8.51.0(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(prettier@3.10.2)(valibot@1.5.0(typescript@5.9.3))(zod@4.6.7)
+        specifier: 8.52.0
+        version: 8.52.0(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(prettier@3.10.2)(valibot@1.5.0(typescript@5.9.3))(zod@4.6.7)
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
@@ -125,16 +125,16 @@ importers:
         version: 5.9.3
       vite:
         specifier: ^7.3.8
-        version: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+        version: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       vite-plugin-svgr:
         specifier: ^4.5.0
-        version: 4.5.0(rollup@4.64.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.5.0(rollup@4.64.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       vite-tsconfig-paths:
         specifier: ^5.1.4
-        version: 5.1.4(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.1.4(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       vitest:
         specifier: ^5.1.2
-        version: 5.1.2(@types/node@26.6.11)(happy-dom@21.0.4)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        version: 5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       vscode:
         specifier: npm:@codingame/monaco-vscode-api@1.83.3
         version: '@codingame/monaco-vscode-api@1.83.3'
@@ -142,29 +142,29 @@ importers:
   playwright:
     devDependencies:
       '@playwright/test':
-        specifier: 1.65.2
-        version: 1.65.2
+        specifier: 1.66.0
+        version: 1.66.0
 
   webviews/process-editor:
     dependencies:
       '@axonivy/process-editor':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))
+        version: 12.0.21-next.1868.854710e6(@axonivy/ui-icons@12.0.21-next.866.cc81446)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))
       '@axonivy/process-editor-inscription':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2(689e5f3b0668ee2933c4b9e43d190375)
+        version: 12.0.21-next.1868.854710e6(688261ed0578e57af89f468777f895e0)
       '@axonivy/process-editor-inscription-core':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)
+        version: 12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)
       '@axonivy/process-editor-inscription-protocol':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2
+        version: 12.0.21-next.1868.854710e6
       '@axonivy/process-editor-inscription-view':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+        version: 12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@axonivy/process-editor-protocol':
         specifier: next-12.0.21
-        version: 12.0.21-next.1866.ebbbfcb2(inversify@6.2.2(reflect-metadata@0.2.2))
+        version: 12.0.21-next.1868.854710e6(inversify@6.2.2(reflect-metadata@0.2.2))
       '@codingame/monaco-vscode-editor-service-override':
         specifier: 1.83.3
         version: 1.83.3
@@ -196,11 +196,11 @@ packages:
   '@adobe/css-tools@4.5.0':
     resolution: {integrity: sha512-6OzddxPio9UiWTCemp4N8cYLV2ZN1ncRnV1cVGtve7dhPOtRkleRyx32GQCYSwDYgaHU3USMm84tNsvKzRCa1Q==}
 
-  '@axonivy/dataclass-editor-protocol@12.0.21-next.785.3a6615a':
-    resolution: {integrity: sha512-mQypEt4tLIe+HmRWQPfxnBOdGqhC/U1Vi/ReIdqQ8CuwY4Xx+5Ut6h04lUCMvOlkbyEd1mrAwVsdRU8CNgPRlA==}
+  '@axonivy/dataclass-editor-protocol@12.0.21-next.787.99de0d7':
+    resolution: {integrity: sha512-FHOOJGlcg8Q43mmytCixL05DMcODpjm5v3EV+wxxduqY/2Ur/YtNsKkOm4jNztq4KpRrD0yv7/Cj6gwHPdjbbw==}
 
-  '@axonivy/dataclass-editor@12.0.21-next.785.3a6615a':
-    resolution: {integrity: sha512-pzG6rV01kaH8cfullbJAKGKaTslhmGL5m5rnZvbIP6PFv5nEK1dd2EZRk94GMw8jeeIr4bZO7QSGR99yO61ZHQ==}
+  '@axonivy/dataclass-editor@12.0.21-next.787.99de0d7':
+    resolution: {integrity: sha512-lujVJDKTCmYS3n4oFCQrvPuwhy6GsSrc8qbe2NYpAzTcH5dIAWeVDcqow8W6HLPmE8dRgZuWzK0j1t9FfLskOw==}
     peerDependencies:
       '@axonivy/jsonrpc': ~12.0.21-next
       '@axonivy/ui-components': ~12.0.21-next
@@ -208,41 +208,41 @@ packages:
       '@tanstack/react-query': ^5.32
       react: ^18.2 || ^19.0
 
-  '@axonivy/eslint-config@12.0.21-next.864.a11f18f':
-    resolution: {integrity: sha512-RANtVc0uvSI31mEa0mwRSwOQoRq0JeYidYMJ2xzJQ0MtpKwSpPdXgCR63tZRWmCP6uz2wQDmOH9WYhBSJ6/4EA==}
+  '@axonivy/eslint-config@12.0.21-next.866.cc81446':
+    resolution: {integrity: sha512-61RoQunXUTGMjwtqwZDvyOzWf9v+ZbphRFSa0gfYTxLf5+K2NsZbYm7/Sm1kJ9WZp4VROa5ZlXYUAi13q4YjDA==}
 
-  '@axonivy/form-editor-core@12.0.21-next.1088.9fb82e1':
-    resolution: {integrity: sha512-JxcjS4feQSC5IMfceeo6Fd6s7tHi3861LI/7r7jElKM1Hi/xCO8SWCwjF1bI+gyOQxbmMkMtzNGAN62tKd4KeQ==}
+  '@axonivy/form-editor-core@12.0.21-next.1090.cc802e4':
+    resolution: {integrity: sha512-mBIBg02XnvoapLZKSEo09GegrHLTIW1ByBHQNlPVqeni6kTSr3SjPsrK7N64h3SnDthk/dszjN4+1rvMt//Qnw==}
     peerDependencies:
       '@axonivy/jsonrpc': ~12.0.21-next
 
-  '@axonivy/form-editor-protocol@12.0.21-next.1088.9fb82e1':
-    resolution: {integrity: sha512-TkacWuNHRCKzyYXtAmX52fnBvAKHMhma+EMSO1q6b58D8USR+Pfb/bMp9Uw3UO4zDvF6tf3KpijOr3OQkQCoGw==}
+  '@axonivy/form-editor-protocol@12.0.21-next.1090.cc802e4':
+    resolution: {integrity: sha512-qEGmRHQme2G89kc/IeHBpLRayp9P+kcqtMdN7P8XcPEAMrK3Fl31npW++28d57Wr35juOJrtLjAeGXnK0VCMTA==}
 
-  '@axonivy/form-editor@12.0.21-next.1088.9fb82e1':
-    resolution: {integrity: sha512-KtMK9P4U7nJxSzqbwwFRCJ6vM2tw2qYyVmLSK8zVRE5KNt2YfPssP8cTJUTaK7v6uw8x9JtZ2LN1d7g01lRthQ==}
+  '@axonivy/form-editor@12.0.21-next.1090.cc802e4':
+    resolution: {integrity: sha512-7/hMdEWsXqJPH8iDCFbq+rA8R6Da/d3rsKXYmtyThRboRCUU2uY7coItT/O+F9Lza/VcxXpv62iYxLt7L2Zk4A==}
     peerDependencies:
       '@axonivy/ui-components': ~12.0.21-next
       '@axonivy/ui-icons': ~12.0.21-next
       '@tanstack/react-query': ^5.32
       react: ^18.2 || ^19.0
 
-  '@axonivy/jsonrpc@12.0.21-next.864.a11f18f':
-    resolution: {integrity: sha512-jXOiDZE5IznXA9sD8QaNIRJDzO6NpyQWdr010PmQILv/LDagzJgPs9mOUoQ4r4meIsawo0d4CIxSEL2tKG0HXQ==}
+  '@axonivy/jsonrpc@12.0.21-next.866.cc81446':
+    resolution: {integrity: sha512-LSD8PJy4cCBAhIkYGC3l3lFc7RI/enqG4khMzgEAKCZXwYIK+AnAvg3xsRQ7MGQOEeZAoZoQlwBhdNcfZvsdVA==}
 
-  '@axonivy/process-editor-inscription-core@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-4OatyaQiuyQ9ZJet5MUtBzEhXpqFSyOOdqc/v+xoe8iSJj+SmWyAPTCwKF1h3grdinqEBizqUd8duQfDnHXAsw==}
+  '@axonivy/process-editor-inscription-core@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-7jf+wyHgjdmaK+69N53viGve/YDjKwKZ1oWBa44dAbJqxYjDH0ruldHI1iuLfU+spdzghc4c6PEfzrhIunBkRw==}
     peerDependencies:
       '@axonivy/jsonrpc': ~12.0.21-next
 
   '@axonivy/process-editor-inscription-protocol@12.0.16-next.1738.f4e57a8e':
     resolution: {integrity: sha512-BWpY1FAJYWoDZb+B0aDHaPHooad5L+2kazR6l8eywjlXDzuqsKP+GrUf0qfPq7v1bU8EZrOcMAkxb4OUj5s/3w==}
 
-  '@axonivy/process-editor-inscription-protocol@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-4Ls8N+pslT0iJs7Z4WHSyxbYng+2e/Kh2D0+xp1sffMYJv5mTOPWplTsk142u2e8fdy76BYPujvToxVF6nQB0A==}
+  '@axonivy/process-editor-inscription-protocol@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-UGefBABkoG1lB1ub2EoW3uLpS2BhnA1nMmAykUfRKoPBfJPSGTegY7w69BSB5enZk5mn6/kdlWp0A8k4z9kYvg==}
 
-  '@axonivy/process-editor-inscription-view@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-S6JJc5WH/Hnh6M1tyvUy3A5utkgWMBH6DH29X2nP4wRKp4cQFvvbWJonSASZZkZwiD/+BWXUR1zjwg5zRbsy1A==}
+  '@axonivy/process-editor-inscription-view@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-VKg0yTy1PqfiBazugYmNLioq4m2Oz3jtJoLS9nAscDntgyQzxjLYxLnrQ1TgOj8tC3GwTP7HGbkXKIMqbzPqHQ==}
     peerDependencies:
       '@axonivy/ui-components': ~12.0.21-next
       '@axonivy/ui-icons': ~12.0.21-next
@@ -253,8 +253,8 @@ packages:
       downshift: ^9.0
       react: ^18.2 || ^19.0
 
-  '@axonivy/process-editor-inscription@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-nPYcd9GQLtNT2be6czam0NVZ2bvV5bV8LUjiuInpmLu0xXKg3ErtHUycf6kAcZ4bD2FTAiw8bFkfZ9k+VKTpxQ==}
+  '@axonivy/process-editor-inscription@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-UnEwGNfTH7MN1NwO/1MOPsWlrvXiY7wpAr12G2Dk8+gYOcEHm0pMA2PB5r31/H6kqsef9U/7dwkQKVMctFYNdA==}
     peerDependencies:
       '@axonivy/jsonrpc': ~12.0.21-next
       '@axonivy/ui-icons': ~12.0.21-next
@@ -262,30 +262,30 @@ packages:
       react: ^18.2
       react-aria: ^3.38
 
-  '@axonivy/process-editor-protocol@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-x+6WlgajqPbpv1Zf7hF2D82drv0voTCYIJuFmx9CMgNw+JoWdaT9VmrnmTzDYiBCkWVgFCSZ9B61SIUtjeH+0w==}
+  '@axonivy/process-editor-protocol@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-pXsiBMqWWMZGCn5df3cABZ7oeifEN33MFY3u9ShVfwIAbvBV7BOs+azNyJRrP6S53VVa9/M6t5IaBdHJcQLhqQ==}
 
-  '@axonivy/process-editor@12.0.21-next.1866.ebbbfcb2':
-    resolution: {integrity: sha512-TGkRK4OLT5ItgPukGVOah+qlbyvgUlKu47TvzlLOobNXuKdi4bD6Tlm6aertIurlGIa1Zm4tAIvleKX+hFo14A==}
+  '@axonivy/process-editor@12.0.21-next.1868.854710e6':
+    resolution: {integrity: sha512-bVAhzxUdKqvy01aBKdQml6aQ7gG/NcULPshCsNWpX+SRqVxVALZyllTL0INKlLP3LAu9AXEdRf75WmPW4p94pA==}
     peerDependencies:
       '@axonivy/ui-icons': ~12.0.21-next
       snabbdom: 3.5.1
       sprotty: 1.4.0
 
-  '@axonivy/ui-components@12.0.21-next.864.a11f18f':
-    resolution: {integrity: sha512-yvcsjz7JH+ILnYG0uJNW9q1NAElBNUyR6XsjaSXsXZrCUutmmlWqFLEqTb+anDLUn7UmGL9lIhf8xJCCU53Y7g==}
+  '@axonivy/ui-components@12.0.21-next.866.cc81446':
+    resolution: {integrity: sha512-mLHwOynSYxspwMllj1Dq97OkY8T5vaD98zSweEOSTiF5Vg+H2No8Q+c9nz/ccU+w+lWUM71IRbTbEM8XlCE7DA==}
     peerDependencies:
       '@axonivy/ui-icons': ~12.0.21-next
       react: ^18.2 || ^19.0
 
-  '@axonivy/ui-icons@12.0.21-next.864.a11f18f':
-    resolution: {integrity: sha512-RrnOEvKDGgPRx2gLyeZ1yr65fj4QRgmBhRg56eD23kJltqToaaPQkBvrg/HFwlVwf3r9yqRVXMumqHAgEW1fdg==}
+  '@axonivy/ui-icons@12.0.21-next.866.cc81446':
+    resolution: {integrity: sha512-ku09tlmmabbzB4elHy1J2iLqRUCJGsSTY3lbfsbAbneCyP/5Cwsp/dcCXqVxb8Uny6ePK9ZSDlh4RHykTQLK2w==}
 
-  '@axonivy/variable-editor-protocol@12.0.21-next.957.a915037':
-    resolution: {integrity: sha512-0cSDfEFszrULN0DvsYl1bT2fOb9wFOQsfeIXI+eKtphkkVS91XalB6w2cvPNIBTUQQJJqml+VKoxSNyO8/bI6g==}
+  '@axonivy/variable-editor-protocol@12.0.21-next.959.e68cc78':
+    resolution: {integrity: sha512-EuigY5uw2bpoVMkiLXlAAe6rjvXGIz1NlWdM9cwcP4jAwSAKSd4q0Nh+kH4dUAtaZ7epWVsCSVyIxapytFEQPw==}
 
-  '@axonivy/variable-editor@12.0.21-next.957.a915037':
-    resolution: {integrity: sha512-hE4o3yoiXj+dx8BiU4UbZZwGaFLcMcShYaDng8m4sjV7LlZx3/kLf7IgU0KLpTlTOse3gMT+ZZwFY0dlitZvKQ==}
+  '@axonivy/variable-editor@12.0.21-next.959.e68cc78':
+    resolution: {integrity: sha512-eD8h9e/tyuTyXidFXgmz2PxQh+/F04s3CzQCGhzslrVQybCO8yvdeZ4xhbf2r13iy7o2UmNFdaWaK8SLlj6VwQ==}
     peerDependencies:
       '@axonivy/jsonrpc': ~12.0.21-next
       '@axonivy/ui-components': ~12.0.21-next
@@ -793,14 +793,14 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@orval/angular@8.51.0':
-    resolution: {integrity: sha512-gS15KWdpa0G/c4Oc1yFLAPPujaLmf4rYOs4RJoz/2pyfsiWtuGDFVEOkv2Yr7EqEAordI/HSrIA+DAP+3ij4rA==}
+  '@orval/angular@8.52.0':
+    resolution: {integrity: sha512-ESs2NIReuAjx9K3yWbHMjXuOkBGMLem7iIBdn7dQGmpgQPq1tpAZXdbAfLBeqmsjv176QN0H1cWmihULjYAqKA==}
 
-  '@orval/axios@8.51.0':
-    resolution: {integrity: sha512-hJt89BUsrdWF6ulHQPlPGfLROfRw84+y/SHj++opWXwybQGKZH15n2RRHmUL8TxpqXHSelut7lzneBbMV38TMg==}
+  '@orval/axios@8.52.0':
+    resolution: {integrity: sha512-tQRTN6q/tO8WtBYq4u2Ra0GGci5f4bGtSEbSBVwag+O/IWvMpecxRSSqTSenGiPoLxz3E+/yJ6NfQ4doLgiPIQ==}
 
-  '@orval/core@8.51.0':
-    resolution: {integrity: sha512-lI3eKYhX1GZJA3YwlLHOY8sMNECwycWSgLC0TFefw0ZZsDP73FvRPAVSS1O9dbehrU/5iCnDG6PNth4srcKsVA==}
+  '@orval/core@8.52.0':
+    resolution: {integrity: sha512-9+aLb41zEgWIffuV6+G+z6FpEnd3zwhDaDUFFh6zXEh44JcVOa8hA/aOA7hDJcIdbD2HIKZyWu/Rw0NCk2ILyw==}
     peerDependencies:
       '@faker-js/faker': '>=8'
       '@modelcontextprotocol/server': '>=2'
@@ -810,30 +810,30 @@ packages:
       '@modelcontextprotocol/server':
         optional: true
 
-  '@orval/effect@8.51.0':
-    resolution: {integrity: sha512-bYMf6JbyRwuSWXgeaCDObehhFYXsqVve8it/ntXduDs7QcV4b33/N89TbhPOQRb0QtVjvLXN3gXAUXWQNFw31w==}
+  '@orval/effect@8.52.0':
+    resolution: {integrity: sha512-ofXGx19N5jPq/zEzjb53Qj947vMcHNWENzoByqxm6GW2GTRM0ie8CCflZ4e+E3k554b4NXi+gtmMhM+l7C4R8Q==}
     peerDependencies:
       effect: '>=3'
     peerDependenciesMeta:
       effect:
         optional: true
 
-  '@orval/fetch@8.51.0':
-    resolution: {integrity: sha512-Mo0FUSiKPG+rOK1LrVmpwtZ084Tm1dMHSH3JbHmCftKyqOArAEeIqWpDk5RnA6sq1JxaSNtAFwe2HKMYCko5yg==}
+  '@orval/fetch@8.52.0':
+    resolution: {integrity: sha512-q52RGUrFiwIgxRrUWwZGxNyZ8ciKUHXSZGGddgqR4xU1/4ByxHbjH0SiGSdlXOpuSEG3055OV/DPPt1tCw/RTw==}
 
-  '@orval/hono@8.51.0':
-    resolution: {integrity: sha512-FqPfMfXlADCLKuCwmU4hEEu8KEWdd/uxEQnA1OVsjcebe4plf2lGSVLJE0l2ESt89UHoBuFWhmnCK8hSlEGp7g==}
+  '@orval/hono@8.52.0':
+    resolution: {integrity: sha512-u/53/UxoXHU7/X8J4y2rJmCP+/HBDMJEp15agVZiYwXg+3YwL25qcMOKqqS6m8K9VEYiJrn7LrdrURnbkxkgMQ==}
 
-  '@orval/mcp@8.51.0':
-    resolution: {integrity: sha512-KQSVy62ax3i+WJobMFyohqS0JslLeZJorixB/XmvFp/qQVV2wvpt0tj5dfpItBI5VUjXTzTwJqJyhCh0Ojp4LA==}
+  '@orval/mcp@8.52.0':
+    resolution: {integrity: sha512-CnL/0hhHZO/rkPa8T3DZ1r6nGWNuYHziB11uDDgqznyKwq1njwtLgOsRzP6ppEteS/6Y4Wh7j08CSxXyOMuLPg==}
     peerDependencies:
       '@modelcontextprotocol/server': '>=2'
     peerDependenciesMeta:
       '@modelcontextprotocol/server':
         optional: true
 
-  '@orval/mock@8.51.0':
-    resolution: {integrity: sha512-UIEq1c3X1/gzHdZwmynf4dr5YECrJ7Vjo00CuxoLcJU62hRB0KiXSfT+j/qwk0xbdB2YHQAKF86ti32epRKgQA==}
+  '@orval/mock@8.52.0':
+    resolution: {integrity: sha512-1LMuCgVhmQj7vqf+os6LY9YCUcqrIfXsCM+329Mf9/4KCokN0KPQnw2Z8QLgrvF+Rx6HMuK2kwRbtdssJs6BPw==}
     peerDependencies:
       '@faker-js/faker': '>=8'
       msw: '>=2'
@@ -843,16 +843,16 @@ packages:
       msw:
         optional: true
 
-  '@orval/pinia-colada@8.51.0':
-    resolution: {integrity: sha512-ND0azgKDchjw+eXRhBtg8h1gG9t7pjsXsLDQOEwhjTW24xOslos4U3eAc1s4Nzm9Dde7ntzoROmvQRnj8pPNcg==}
+  '@orval/pinia-colada@8.52.0':
+    resolution: {integrity: sha512-w6OFJgjk9/UCeGWS05raFNziK8SgKphjP00+MkH92MbSKfljzjIrlQZ1Ey7iEvjPZ2hNc9VVvKkjdIEPlSyDNQ==}
     peerDependencies:
       '@pinia/colada': ^1.4.4
     peerDependenciesMeta:
       '@pinia/colada':
         optional: true
 
-  '@orval/query@8.51.0':
-    resolution: {integrity: sha512-pDQI/RjfbSXhME5AdicehE9Bn2DbcP8vpEvZuO+KGDTD7ZEx8P6b/Wvr3PfuwwwRdchWTIP1sGlCc4WZYb0WQw==}
+  '@orval/query@8.52.0':
+    resolution: {integrity: sha512-vezNLvCjItfRNWV6etjacW37FcpIkcP3OJkTlvxYB3qXIGOs17rsdA+JfXcGht5bBl2qdxGQ0GFwLP5e2MXdNA==}
     peerDependencies:
       '@tanstack/angular-query': '>=5'
       '@tanstack/angular-query-experimental': '>=5'
@@ -874,27 +874,27 @@ packages:
       '@tanstack/vue-query':
         optional: true
 
-  '@orval/solid-start@8.51.0':
-    resolution: {integrity: sha512-isfytYhYzzluTeqcLYYOHr2w/qKfXJLaFbwl8CGpeqHZ40ZhNMlhv7xU170ji3EW8IXQNIFxmEEFOEzDF2f8gw==}
+  '@orval/solid-start@8.52.0':
+    resolution: {integrity: sha512-iUFZdc8QWBpLRgI+jTACspg674hsI4cKZzZDLY1ULbDnixV7ir7YSpOXuUGggRuXohC2vdWOBMz0xaaUNgB8NQ==}
 
-  '@orval/swr@8.51.0':
-    resolution: {integrity: sha512-RpX1X16qB3UU0Vr4VhX2rvBJaIx8z1XvoKVueE4uAgyw0Le9NDXbaCtEqXikFWpjIvP7OUhveu8OxT3o1WwC8g==}
+  '@orval/swr@8.52.0':
+    resolution: {integrity: sha512-Kx2KeCH7RFtpRPkDHjon2NsaixNI4ab+/JBMfctMzeIXM8O2WsLgQDgzj4JkBfi9TqH6libBerPtqwuQwoYGvQ==}
     peerDependencies:
       swr: '>=2'
     peerDependenciesMeta:
       swr:
         optional: true
 
-  '@orval/valibot@8.51.0':
-    resolution: {integrity: sha512-IfwGuk/s64nVhy8UnyrDNloemC1Kg/6rEZxHA0rEugAAsyZWpC51yrG7Lgi/vQB/FLKAlDyMJE2efauymaag7A==}
+  '@orval/valibot@8.52.0':
+    resolution: {integrity: sha512-RSI4NQCE813eaXSjjWOgMbVuqpTMIpnq/RdeTClcpyae0sTFJQ6z33n6yVAWbBLs5QYZPJky5JyCT5Qxnz5FGA==}
     peerDependencies:
       valibot: '>=1'
     peerDependenciesMeta:
       valibot:
         optional: true
 
-  '@orval/zod@8.51.0':
-    resolution: {integrity: sha512-s3GjsGO3XkZjCM+zwp91/+I8ju/9Xz/HtYSpIQAtxFO2UobMaMdIQSe/oYEM1KYDWpptHBYw+I0PZd/yxqFmZw==}
+  '@orval/zod@8.52.0':
+    resolution: {integrity: sha512-SL9pM+9apPxvGImXafUdOyDqHhKu/OGOBj/+Qd9lx16IZYaDYh4ceg8eBvXj3E0fYDnjaDhKeF3VoX8V02Qfmw==}
     peerDependencies:
       zod: '>=3'
     peerDependenciesMeta:
@@ -1026,8 +1026,8 @@ packages:
   '@oxc-project/types@0.159.0':
     resolution: {integrity: sha512-QWjWhxheluOJ82kDHNyps00UvRpQCtI34B5A/SzpgQycUD/79FuvT4I0aQIfE/bdPwKmX4QPftnywFBH6FxJhQ==}
 
-  '@playwright/test@1.65.2':
-    resolution: {integrity: sha512-YCNiTHPXCL7V3SOXfjAW27WcmwhqtInvsSbz8by1nRKZ7n6/GGgZfXtEx2ALLs+yUpiMptPFCT9V4HskTVw8Tg==}
+  '@playwright/test@1.66.0':
+    resolution: {integrity: sha512-P+EWb/ZNUIcVi5ohPAEZaNk1udV7Q+aW+AuQ4P2QKKOrU90AGjBL4TV0zZKNTON7KkEX6i7OQJisgwIqfozbAw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -1885,24 +1885,24 @@ packages:
     resolution: {integrity: sha512-DIpUSOhPfQ7u/qfUi/Wgm0wBO56MyBYXGvnlI0NcauDRPqdBUlAZZjW2Dxm92m+k1UWVhKw8YJ4f47+75Aujyw==}
     engines: {node: '>=20'}
 
-  '@tanstack/query-core@5.108.5':
-    resolution: {integrity: sha512-jdRxvdXnM+BnmwRtKUjeSeML/Tqi/Nwe4tzMe9OtnQAZNGDe3fi2W2OeC3Tj1v77o5BtOEJQgjMKXVz+OOxKFQ==}
+  '@tanstack/query-core@5.108.7':
+    resolution: {integrity: sha512-xtKF9iDnfshAv9PCytGLAjt7CmZASPhDLa+7CacrrvvAo4ZEMyIlYxM0hcXHsWjoMzbLuPlqcgungQibpaDsyA==}
 
-  '@tanstack/query-devtools@5.108.5':
-    resolution: {integrity: sha512-GV7bkXd1Zmmp6vc0Ef/3NBqoFOogQQpWjVENHOLe/1xwdgVNT/L8WALHMd1wxHusqROKw8PmzL4wm1RjmC9HEg==}
+  '@tanstack/query-devtools@5.108.7':
+    resolution: {integrity: sha512-DgiE1iKQII3hkONq63F44HsZr+QJ0O/TZSyECP55onl/t5KiiOqjJP7r0sJwBH9UKAOVbZf7ezp4DjIf/VgkKA==}
 
-  '@tanstack/react-query-devtools@5.108.5':
-    resolution: {integrity: sha512-r9B8jXhN7jXeRyEEoeKlhtia7IcpWwsf544JXfi9dVrGEJV7BAnlV554hgq5TU9XdnQmRyxU8l170ZksffNHJQ==}
+  '@tanstack/react-query-devtools@5.108.7':
+    resolution: {integrity: sha512-o4yU7DBNK0ep/lsuuNi6qIPZH/eGhCl6IDI1p5Cg7YUsGKQR/JQyUx78+l7L01pG53PuBdaR6HZczrOwkFfC6w==}
     peerDependencies:
-      '@tanstack/react-query': ^5.108.5
+      '@tanstack/react-query': ^5.108.7
       '@types/react': ^18 || ^19
       react: ^18 || ^19
     peerDependenciesMeta:
       '@types/react':
         optional: true
 
-  '@tanstack/react-query@5.108.5':
-    resolution: {integrity: sha512-LdEDnALG7eaWKJ0qkkdU9RsT7DCsy4p4yepOsGbXETfiwI/mXQej3kwuFBQNDN5iJSC8gpmJB+JBI7nhCPooeg==}
+  '@tanstack/react-query@5.108.7':
+    resolution: {integrity: sha512-vM3UWn7Q+0GYWrYl3ijwJMr6M77tbZfxNZjnsgT2yYAbr3D5jL7JqfLS/yWCICeAc3TWLCIvshTxH0i3+vqL5A==}
     peerDependencies:
       '@types/react': ^18 || ^19
       react: ^18 || ^19
@@ -1994,8 +1994,8 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/node@26.6.11':
-    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
+  '@types/node@26.6.12':
+    resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
 
   '@types/prop-types@15.7.15':
     resolution: {integrity: sha512-F6bEyamV9jKGAFBEmlQnesRPGOQqS2+Uwi0Em15xenOxHaf2hv6L8YCVn3rPdPJOiJfPiCnLIRyvwVaqMY3MIw==}
@@ -3116,8 +3116,8 @@ packages:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
 
-  orval@8.51.0:
-    resolution: {integrity: sha512-M7lPJi9CUtW9zXBWWFDdN8OucdJLUvHza9oVcp8YNiQyySev9igYT/Jq1ubreGhXFtDDOvq25GzDjR9kZJ4hiw==}
+  orval@8.52.0:
+    resolution: {integrity: sha512-565hF6Wzwe0k1L/8m+Bxu1aPZS02KQdpWy5RdlOzthG+dOh5sUxClEvOh9zXW1JBWZnlS6B1GXD3IaaJGtm7Dw==}
     engines: {node: '>=22.18.0'}
     hasBin: true
     peerDependencies:
@@ -3199,13 +3199,13 @@ packages:
   pkg-types@2.3.3:
     resolution: {integrity: sha512-j/lCFdcppV0JxWpCEITdbDltBxPP6cHT+yNJ6Go2OgoSA9518X847X9z0p6LtA4Nc16+eQzCZjRrWanTGvHJ5w==}
 
-  playwright-core@1.65.2:
-    resolution: {integrity: sha512-aHu9F46Mx5ha9iiB+VLZMUUtex3PBw4am9MHptc0IXaJhz++6YXsH96eEyThwCwMkIUiB8TdZcwXqnb3xKDzmA==}
+  playwright-core@1.66.0:
+    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.65.2:
-    resolution: {integrity: sha512-Bfg9lfUnqknFzjWrvz2GMckl656TWYwDHiR+T8MQK1V+Sp1D+ODuxpcsnMQ31BYH+LBiKs6kXRMInesqO8F41w==}
+  playwright@1.66.0:
+    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -3942,18 +3942,18 @@ snapshots:
 
   '@adobe/css-tools@4.5.0': {}
 
-  '@axonivy/dataclass-editor-protocol@12.0.21-next.785.3a6615a': {}
+  '@axonivy/dataclass-editor-protocol@12.0.21-next.787.99de0d7': {}
 
-  '@axonivy/dataclass-editor@12.0.21-next.785.3a6615a(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)':
+  '@axonivy/dataclass-editor@12.0.21-next.787.99de0d7(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@axonivy/dataclass-editor-protocol': 12.0.21-next.785.3a6615a
-      '@axonivy/jsonrpc': 12.0.21-next.864.a11f18f
-      '@axonivy/ui-components': 12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@axonivy/dataclass-editor-protocol': 12.0.21-next.787.99de0d7
+      '@axonivy/jsonrpc': 12.0.21-next.866.cc81446
+      '@axonivy/ui-components': 12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       react: 18.3.1
 
-  '@axonivy/eslint-config@12.0.21-next.864.a11f18f(jiti@2.7.0)(supports-color@7.2.0)(typescript@5.9.3)':
+  '@axonivy/eslint-config@12.0.21-next.866.cc81446(jiti@2.7.0)(supports-color@7.2.0)(typescript@5.9.3)':
     dependencies:
       '@eslint/js': 9.39.5
       '@tanstack/eslint-plugin-query': 5.108.4(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
@@ -3973,20 +3973,20 @@ snapshots:
       - supports-color
       - typescript
 
-  '@axonivy/form-editor-core@12.0.21-next.1088.9fb82e1(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)':
+  '@axonivy/form-editor-core@12.0.21-next.1090.cc802e4(@axonivy/jsonrpc@12.0.21-next.866.cc81446)':
     dependencies:
-      '@axonivy/form-editor-protocol': 12.0.21-next.1088.9fb82e1
-      '@axonivy/jsonrpc': 12.0.21-next.864.a11f18f
+      '@axonivy/form-editor-protocol': 12.0.21-next.1090.cc802e4
+      '@axonivy/jsonrpc': 12.0.21-next.866.cc81446
 
-  '@axonivy/form-editor-protocol@12.0.21-next.1088.9fb82e1': {}
+  '@axonivy/form-editor-protocol@12.0.21-next.1090.cc802e4': {}
 
-  '@axonivy/form-editor@12.0.21-next.1088.9fb82e1(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)':
+  '@axonivy/form-editor@12.0.21-next.1090.cc802e4(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.9.3)':
     dependencies:
-      '@axonivy/form-editor-protocol': 12.0.21-next.1088.9fb82e1
-      '@axonivy/ui-components': 12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
+      '@axonivy/form-editor-protocol': 12.0.21-next.1090.cc802e4
+      '@axonivy/ui-components': 12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
       '@dnd-kit/core': 6.3.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       i18next: 26.4.2(typescript@5.9.3)
       react: 18.3.1
       react-aria: 3.52.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -3997,14 +3997,14 @@ snapshots:
       - react-native
       - typescript
 
-  '@axonivy/jsonrpc@12.0.21-next.864.a11f18f':
+  '@axonivy/jsonrpc@12.0.21-next.866.cc81446':
     dependencies:
       vscode-jsonrpc: 8.2.1
 
-  '@axonivy/process-editor-inscription-core@12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)':
+  '@axonivy/process-editor-inscription-core@12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)':
     dependencies:
-      '@axonivy/jsonrpc': 12.0.21-next.864.a11f18f
-      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1866.ebbbfcb2
+      '@axonivy/jsonrpc': 12.0.21-next.866.cc81446
+      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1868.854710e6
       monaco-editor: 0.44.0
       monaco-editor-workers: 0.44.0(monaco-editor@0.44.0)
       monaco-languageclient: 6.6.1(@codingame/monaco-vscode-api@1.83.3)(monaco-editor@0.44.0)
@@ -4014,18 +4014,18 @@ snapshots:
 
   '@axonivy/process-editor-inscription-protocol@12.0.16-next.1738.f4e57a8e': {}
 
-  '@axonivy/process-editor-inscription-protocol@12.0.21-next.1866.ebbbfcb2': {}
+  '@axonivy/process-editor-inscription-protocol@12.0.21-next.1868.854710e6': {}
 
-  '@axonivy/process-editor-inscription-view@12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@axonivy/process-editor-inscription-view@12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@axonivy/process-editor-inscription-core': 12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)
-      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1866.ebbbfcb2
-      '@axonivy/ui-components': 12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
+      '@axonivy/process-editor-inscription-core': 12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)
+      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1868.854710e6
+      '@axonivy/ui-components': 12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
       '@monaco-editor/react': 4.7.0(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-dialog': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-tabs': 1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       '@tanstack/react-table': 8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@tanstack/react-virtual': 3.14.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       dompurify: 3.5.1
@@ -4040,20 +4040,20 @@ snapshots:
       - react-dom
       - vscode
 
-  '@axonivy/process-editor-inscription@12.0.21-next.1866.ebbbfcb2(689e5f3b0668ee2933c4b9e43d190375)':
+  '@axonivy/process-editor-inscription@12.0.21-next.1868.854710e6(688261ed0578e57af89f468777f895e0)':
     dependencies:
-      '@axonivy/jsonrpc': 12.0.21-next.864.a11f18f
-      '@axonivy/process-editor': 12.0.21-next.1866.ebbbfcb2(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))
-      '@axonivy/process-editor-inscription-core': 12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)
-      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1866.ebbbfcb2
-      '@axonivy/process-editor-inscription-view': 12.0.21-next.1866.ebbbfcb2(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@axonivy/process-editor-protocol': 12.0.21-next.1866.ebbbfcb2(inversify@6.2.2(reflect-metadata@0.2.2))
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
+      '@axonivy/jsonrpc': 12.0.21-next.866.cc81446
+      '@axonivy/process-editor': 12.0.21-next.1868.854710e6(@axonivy/ui-icons@12.0.21-next.866.cc81446)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))
+      '@axonivy/process-editor-inscription-core': 12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)
+      '@axonivy/process-editor-inscription-protocol': 12.0.21-next.1868.854710e6
+      '@axonivy/process-editor-inscription-view': 12.0.21-next.1868.854710e6(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@codingame/monaco-vscode-api@1.83.3)(@radix-ui/react-dialog@1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@radix-ui/react-tabs@1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(@tanstack/react-table@8.21.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(downshift@9.0.13(react@18.3.1))(monaco-editor@0.44.0)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@axonivy/process-editor-protocol': 12.0.21-next.1868.854710e6(inversify@6.2.2(reflect-metadata@0.2.2))
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
       '@codingame/monaco-vscode-editor-service-override': 1.83.3
       '@codingame/monaco-vscode-languages-service-override': 1.83.3
       '@codingame/monaco-vscode-model-service-override': 1.83.3
       '@eclipse-glsp/client': 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       inversify: 6.2.2(reflect-metadata@0.2.2)
       react: 18.3.1
       react-aria: 3.52.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -4070,16 +4070,16 @@ snapshots:
       - sprotty
       - vscode
 
-  '@axonivy/process-editor-protocol@12.0.21-next.1866.ebbbfcb2(inversify@6.2.2(reflect-metadata@0.2.2))':
+  '@axonivy/process-editor-protocol@12.0.21-next.1868.854710e6(inversify@6.2.2(reflect-metadata@0.2.2))':
     dependencies:
       '@eclipse-glsp/protocol': 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))
     transitivePeerDependencies:
       - inversify
 
-  '@axonivy/process-editor@12.0.21-next.1866.ebbbfcb2(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))':
+  '@axonivy/process-editor@12.0.21-next.1868.854710e6(@axonivy/ui-icons@12.0.21-next.866.cc81446)(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)(snabbdom@3.5.1)(sprotty@1.4.0(reflect-metadata@0.2.2))':
     dependencies:
-      '@axonivy/process-editor-protocol': 12.0.21-next.1866.ebbbfcb2(inversify@6.2.2(reflect-metadata@0.2.2))
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
+      '@axonivy/process-editor-protocol': 12.0.21-next.1868.854710e6(inversify@6.2.2(reflect-metadata@0.2.2))
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
       '@eclipse-glsp/client': 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)
       '@eclipse-glsp/protocol': 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))
       '@eclipse-glsp/sprotty': 2.3.0(inversify@6.2.2(reflect-metadata@0.2.2))(reflect-metadata@0.2.2)
@@ -4093,9 +4093,9 @@ snapshots:
       - inversify
       - reflect-metadata
 
-  '@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
       '@radix-ui/react-accordion': 1.3.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-checkbox': 1.4.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       '@radix-ui/react-collapsible': 1.2.1(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -4123,17 +4123,17 @@ snapshots:
       - '@types/react-dom'
       - react-dom
 
-  '@axonivy/ui-icons@12.0.21-next.864.a11f18f': {}
+  '@axonivy/ui-icons@12.0.21-next.866.cc81446': {}
 
-  '@axonivy/variable-editor-protocol@12.0.21-next.957.a915037': {}
+  '@axonivy/variable-editor-protocol@12.0.21-next.959.e68cc78': {}
 
-  '@axonivy/variable-editor@12.0.21-next.957.a915037(@axonivy/jsonrpc@12.0.21-next.864.a11f18f)(@axonivy/ui-components@12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
+  '@axonivy/variable-editor@12.0.21-next.959.e68cc78(@axonivy/jsonrpc@12.0.21-next.866.cc81446)(@axonivy/ui-components@12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(react-dom@18.3.1(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@axonivy/jsonrpc': 12.0.21-next.864.a11f18f
-      '@axonivy/ui-components': 12.0.21-next.864.a11f18f(@axonivy/ui-icons@12.0.21-next.864.a11f18f)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@axonivy/ui-icons': 12.0.21-next.864.a11f18f
-      '@axonivy/variable-editor-protocol': 12.0.21-next.957.a915037
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@axonivy/jsonrpc': 12.0.21-next.866.cc81446
+      '@axonivy/ui-components': 12.0.21-next.866.cc81446(@axonivy/ui-icons@12.0.21-next.866.cc81446)(@types/react-dom@18.3.7(@types/react@18.3.32))(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
+      '@axonivy/ui-icons': 12.0.21-next.866.cc81446
+      '@axonivy/variable-editor-protocol': 12.0.21-next.959.e68cc78
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       '@tanstack/react-virtual': 3.14.13(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react: 18.3.1
       yaml: 2.9.1
@@ -4658,21 +4658,21 @@ snapshots:
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
 
-  '@orval/angular@8.51.0':
+  '@orval/angular@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/axios@8.51.0':
+  '@orval/axios@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/core@8.51.0':
+  '@orval/core@8.52.0':
     dependencies:
       '@scalar/openapi-types': 0.9.8
       acorn: 8.18.0
@@ -4681,93 +4681,94 @@ snapshots:
       esutils: 2.0.3
       jiti: 2.7.0
       jsesc: 3.0.2
+      oxc-parser: 0.159.0
       tinyglobby: 0.2.17
 
-  '@orval/effect@8.51.0':
+  '@orval/effect@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/fetch@8.51.0':
+  '@orval/fetch@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/hono@8.51.0(zod@4.6.7)':
+  '@orval/hono@8.52.0(zod@4.6.7)':
     dependencies:
-      '@orval/core': 8.51.0
-      '@orval/zod': 8.51.0(zod@4.6.7)
+      '@orval/core': 8.52.0
+      '@orval/zod': 8.52.0(zod@4.6.7)
       oxc-parser: 0.159.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
       - zod
 
-  '@orval/mcp@8.51.0(zod@4.6.7)':
+  '@orval/mcp@8.52.0(zod@4.6.7)':
     dependencies:
-      '@orval/core': 8.51.0
-      '@orval/fetch': 8.51.0
-      '@orval/zod': 8.51.0(zod@4.6.7)
+      '@orval/core': 8.52.0
+      '@orval/fetch': 8.52.0
+      '@orval/zod': 8.52.0(zod@4.6.7)
     transitivePeerDependencies:
       - '@faker-js/faker'
       - zod
 
-  '@orval/mock@8.51.0':
+  '@orval/mock@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@modelcontextprotocol/server'
 
-  '@orval/pinia-colada@8.51.0':
+  '@orval/pinia-colada@8.52.0':
     dependencies:
-      '@orval/axios': 8.51.0
-      '@orval/core': 8.51.0
-      '@orval/fetch': 8.51.0
+      '@orval/axios': 8.52.0
+      '@orval/core': 8.52.0
+      '@orval/fetch': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/query@8.51.0(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))':
+  '@orval/query@8.52.0(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))':
     dependencies:
-      '@orval/core': 8.51.0
-      '@orval/fetch': 8.51.0
+      '@orval/core': 8.52.0
+      '@orval/fetch': 8.52.0
     optionalDependencies:
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/solid-start@8.51.0':
+  '@orval/solid-start@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/swr@8.51.0':
+  '@orval/swr@8.52.0':
     dependencies:
-      '@orval/core': 8.51.0
-      '@orval/fetch': 8.51.0
+      '@orval/core': 8.52.0
+      '@orval/fetch': 8.52.0
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/valibot@8.51.0(valibot@1.5.0(typescript@5.9.3))':
+  '@orval/valibot@8.52.0(valibot@1.5.0(typescript@5.9.3))':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
     optionalDependencies:
       valibot: 1.5.0(typescript@5.9.3)
     transitivePeerDependencies:
       - '@faker-js/faker'
       - '@modelcontextprotocol/server'
 
-  '@orval/zod@8.51.0(zod@4.6.7)':
+  '@orval/zod@8.52.0(zod@4.6.7)':
     dependencies:
-      '@orval/core': 8.51.0
+      '@orval/core': 8.52.0
       acorn: 8.18.0
       eslint-scope: 9.1.2
       globals: 17.13.0
@@ -4837,9 +4838,9 @@ snapshots:
 
   '@oxc-project/types@0.159.0': {}
 
-  '@playwright/test@1.65.2':
+  '@playwright/test@1.66.0':
     dependencies:
-      playwright: 1.65.2
+      playwright: 1.66.0
 
   '@radix-ui/number@1.1.3': {}
 
@@ -5340,7 +5341,7 @@ snapshots:
       react-aria: 3.52.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
       react-dom: 18.3.1(react@18.3.1)
 
-  '@react-router/dev@7.18.7(@types/node@26.6.11)(jiti@2.7.0)(react-router@7.18.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))(yaml@2.9.1)':
+  '@react-router/dev@7.18.7(@types/node@26.6.12)(jiti@2.7.0)(react-router@7.18.7(@types/react@18.3.32)(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))(yaml@2.9.1)':
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/generator': 7.29.8
@@ -5370,8 +5371,8 @@ snapshots:
       semver: 7.8.5
       tinyglobby: 0.2.17
       valibot: 1.5.0(typescript@5.9.3)
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
-      vite-node: 3.2.4(@types/node@26.6.11)(jiti@2.7.0)(supports-color@7.2.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
+      vite-node: 3.2.4(@types/node@26.6.12)(jiti@2.7.0)(supports-color@7.2.0)(yaml@2.9.1)
     optionalDependencies:
       typescript: 5.9.3
     transitivePeerDependencies:
@@ -5703,32 +5704,32 @@ snapshots:
     dependencies:
       remove-accents: 0.5.0
 
-  '@tanstack/query-core@5.108.5': {}
+  '@tanstack/query-core@5.108.7': {}
 
-  '@tanstack/query-devtools@5.108.5':
+  '@tanstack/query-devtools@5.108.7':
     dependencies:
       '@kobalte/core': 0.13.14(solid-js@1.9.20)
       '@solid-primitives/keyed': 1.5.3(solid-js@1.9.20)
       '@solid-primitives/resize-observer': 2.2.0(solid-js@1.9.20)
       '@solid-primitives/storage': 1.3.11(solid-js@1.9.20)
       '@tanstack/match-sorter-utils': 9.2.6
-      '@tanstack/query-core': 5.108.5
+      '@tanstack/query-core': 5.108.7
       '@tanstack/solid-virtual': 3.13.53(solid-js@1.9.20)
       solid-js: 1.9.20
       solid-transition-group: 0.2.3(solid-js@1.9.20)
       superjson: 2.2.6
 
-  '@tanstack/react-query-devtools@5.108.5(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(@types/react@18.3.32)(react@18.3.1)':
+  '@tanstack/react-query-devtools@5.108.7(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@tanstack/query-devtools': 5.108.5
-      '@tanstack/react-query': 5.108.5(@types/react@18.3.32)(react@18.3.1)
+      '@tanstack/query-devtools': 5.108.7
+      '@tanstack/react-query': 5.108.7(@types/react@18.3.32)(react@18.3.1)
       react: 18.3.1
     optionalDependencies:
       '@types/react': 18.3.32
 
-  '@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1)':
+  '@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1)':
     dependencies:
-      '@tanstack/query-core': 5.108.5
+      '@tanstack/query-core': 5.108.7
       react: 18.3.1
     optionalDependencies:
       '@types/react': 18.3.32
@@ -5823,7 +5824,7 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/node@26.6.11':
+  '@types/node@26.6.12':
     dependencies:
       undici-types: 8.9.0
 
@@ -5845,7 +5846,7 @@ snapshots:
 
   '@types/ws@8.18.2':
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   '@typescript-eslint/eslint-plugin@8.74.0(@typescript-eslint/parser@8.74.0(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3))(eslint@9.39.5(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)':
     dependencies:
@@ -5964,7 +5965,7 @@ snapshots:
     dependencies:
       '@vanilla-extract/css': 1.21.2
 
-  '@vitejs/plugin-react@4.7.0(supports-color@7.2.0)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitejs/plugin-react@4.7.0(supports-color@7.2.0)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@babel/core': 7.29.7(supports-color@7.2.0)
       '@babel/plugin-transform-react-jsx-self': 7.29.7(@babel/core@7.29.7(supports-color@7.2.0))
@@ -5972,18 +5973,18 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@vitest/mocker@5.1.2(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.2(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
 
   '@vitest/spy@5.1.2': {}
 
@@ -6142,7 +6143,7 @@ snapshots:
 
   buffer-image-size@0.6.4:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
 
   cac@6.7.14: {}
 
@@ -6729,7 +6730,7 @@ snapshots:
 
   happy-dom@21.0.4:
     dependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       '@types/whatwg-mimetype': 3.0.2
       '@types/ws': 8.18.2
       buffer-image-size: 0.6.4
@@ -7112,23 +7113,23 @@ snapshots:
       type-check: 0.4.0
       word-wrap: 1.2.5
 
-  orval@8.51.0(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))(prettier@3.10.2)(valibot@1.5.0(typescript@5.9.3))(zod@4.6.7):
+  orval@8.52.0(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))(prettier@3.10.2)(valibot@1.5.0(typescript@5.9.3))(zod@4.6.7):
     dependencies:
       '@commander-js/extra-typings': 15.0.0(commander@15.0.0)
-      '@orval/angular': 8.51.0
-      '@orval/axios': 8.51.0
-      '@orval/core': 8.51.0
-      '@orval/effect': 8.51.0
-      '@orval/fetch': 8.51.0
-      '@orval/hono': 8.51.0(zod@4.6.7)
-      '@orval/mcp': 8.51.0(zod@4.6.7)
-      '@orval/mock': 8.51.0
-      '@orval/pinia-colada': 8.51.0
-      '@orval/query': 8.51.0(@tanstack/react-query@5.108.5(@types/react@18.3.32)(react@18.3.1))
-      '@orval/solid-start': 8.51.0
-      '@orval/swr': 8.51.0
-      '@orval/valibot': 8.51.0(valibot@1.5.0(typescript@5.9.3))
-      '@orval/zod': 8.51.0(zod@4.6.7)
+      '@orval/angular': 8.52.0
+      '@orval/axios': 8.52.0
+      '@orval/core': 8.52.0
+      '@orval/effect': 8.52.0
+      '@orval/fetch': 8.52.0
+      '@orval/hono': 8.52.0(zod@4.6.7)
+      '@orval/mcp': 8.52.0(zod@4.6.7)
+      '@orval/mock': 8.52.0
+      '@orval/pinia-colada': 8.52.0
+      '@orval/query': 8.52.0(@tanstack/react-query@5.108.7(@types/react@18.3.32)(react@18.3.1))
+      '@orval/solid-start': 8.52.0
+      '@orval/swr': 8.52.0
+      '@orval/valibot': 8.52.0(valibot@1.5.0(typescript@5.9.3))
+      '@orval/zod': 8.52.0(zod@4.6.7)
       '@scalar/json-magic': 0.16.1
       '@scalar/openapi-parser': 0.29.16
       '@scalar/openapi-types': 0.9.8
@@ -7236,11 +7237,11 @@ snapshots:
       exsolve: 1.1.3
       pathe: 2.0.3
 
-  playwright-core@1.65.2: {}
+  playwright-core@1.66.0: {}
 
-  playwright@1.65.2:
+  playwright@1.66.0:
     dependencies:
-      playwright-core: 1.65.2
+      playwright-core: 1.66.0
 
   possible-typed-array-names@1.1.0: {}
 
@@ -7805,13 +7806,13 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  vite-node@3.2.4(@types/node@26.6.11)(jiti@2.7.0)(supports-color@7.2.0)(yaml@2.9.1):
+  vite-node@3.2.4(@types/node@26.6.12)(jiti@2.7.0)(supports-color@7.2.0)(yaml@2.9.1):
     dependencies:
       cac: 6.7.14
       debug: 4.4.3(supports-color@7.2.0)
       es-module-lexer: 1.7.0
       pathe: 2.0.3
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@types/node'
       - jiti
@@ -7826,29 +7827,29 @@ snapshots:
       - tsx
       - yaml
 
-  vite-plugin-svgr@4.5.0(rollup@4.64.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vite-plugin-svgr@4.5.0(rollup@4.64.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@rollup/pluginutils': 5.4.0(rollup@4.64.0)
       '@svgr/core': 8.1.0(supports-color@7.2.0)(typescript@5.9.3)
       '@svgr/plugin-jsx': 8.1.0(@svgr/core@8.1.0(supports-color@7.2.0)(typescript@5.9.3))(supports-color@7.2.0)
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - rollup
       - supports-color
       - typescript
 
-  vite-tsconfig-paths@5.1.4(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vite-tsconfig-paths@5.1.4(supports-color@7.2.0)(typescript@5.9.3)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@5.9.3)
     optionalDependencies:
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
       - typescript
 
-  vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1):
+  vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.28.2
       fdir: 6.5.0(picomatch@4.0.7)
@@ -7857,15 +7858,15 @@ snapshots:
       rollup: 4.64.0
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       fsevents: 2.3.3
       jiti: 2.7.0
       yaml: 2.9.1
 
-  vitest@5.1.2(@types/node@26.6.11)(happy-dom@21.0.4)(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@5.1.2(@types/node@26.6.12)(happy-dom@21.0.4)(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.2(vite@7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -7876,10 +7877,10 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 7.3.8(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 7.3.8(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      '@types/node': 26.6.11
+      '@types/node': 26.6.12
       happy-dom: 21.0.4
     transitivePeerDependencies:
       - msw
