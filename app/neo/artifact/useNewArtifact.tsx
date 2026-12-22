@@ -62,10 +62,13 @@ export const NewArtifactDialogProvider = ({ children }: { children: React.ReactN
   const [dataClass, setDataClass] = useState<DataClassIdentifier | undefined>();
 
   useEffect(() => {
-    setProject(newArtifact?.project);
     setName('');
     setDataClass(undefined);
   }, [newArtifact, ws]);
+
+  useEffect(() => {
+    setProject(undefined);
+  }, [ws]);
 
   useEffect(() => {
     setNamespace(newArtifact?.namespaceRequired && project ? project.defaultNamespace : '');
@@ -81,6 +84,9 @@ export const NewArtifactDialogProvider = ({ children }: { children: React.ReactN
 
   const open = (context: NewArtifact) => {
     onDialogOpenChange(true);
+    if (context.project) {
+      setProject(context.project);
+    }
     setNewArtifact(context);
   };
   const close = () => onDialogOpenChange(false);
@@ -90,8 +96,8 @@ export const NewArtifactDialogProvider = ({ children }: { children: React.ReactN
   );
   const namespaceValidation = useMemo(() => validateArtifactNamespace(namespace, newArtifact?.type), [namespace, newArtifact?.type]);
   const buttonDisabled = useMemo(
-    () => nameValidation?.variant === 'error' || namespaceValidation?.variant === 'error',
-    [nameValidation, namespaceValidation]
+    () => project === undefined || nameValidation?.variant === 'error' || namespaceValidation?.variant === 'error',
+    [nameValidation, namespaceValidation, project]
   );
   return (
     <NewArtifactDialogContext.Provider value={{ open, close, dialogState, newArtifact }}>
